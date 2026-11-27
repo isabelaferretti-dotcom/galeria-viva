@@ -1,0 +1,93 @@
+body {
+    background-color: #f5f6fa;
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+
+.navbar {
+    padding: 15px 0;
+}
+
+
+h1 {
+    font-weight: bold;
+    color: #212529;
+    margin-bottom: 10px;
+}
+
+
+main p {
+    font-size: 16px;
+}
+
+
+.filtro-btn {
+    border-radius: 20px;
+    padding: 8px 20px;
+    transition: 0.3s;
+}
+
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.imagem-galeria {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+.card-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+
+.card .btn {
+    border-radius: 8px;
+}
+
+
+#modalFoto {
+    max-height: 500px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+@media (max-width: 576px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .imagem-galeria {
+        height: 200px;
+    }
+
+    .filtro-btn {
+        padding: 7px 14px;
+        font-size: 14px;
+    }
+
+}
